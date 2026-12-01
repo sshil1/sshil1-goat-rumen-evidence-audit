@@ -1,0 +1,11 @@
+set,n,decomposition,status
+Core,145,2 external + 7 original-excluded + 118 selected + 18 unresolved-263,reproduced from frozen documentation/projections
+Secondary,50,8 + 22 + 20,reproduced from frozen documentation/projections
+Excluded,836,818 + 2 + 16,reproduced from frozen documentation/projections
+Unresolved,1696,1368 + 119 + 209,reproduced from frozen documentation/projections
+Total,2727,2 + 2201 + 261 + 263,reproduced from frozen documentation/projections
+Grade A,48,subset of core,reproduced from frozen documentation/projections
+Grade B,72,all ARCHIVED_XML,reproduced from frozen documentation/projections
+Baseline 260,260,118 core + 22 secondary + 1 review exclusion + 119 unresolved,reproduced from frozen documentation/projections
+Source depth,145,ARCHIVED_XML 112 + MASTER_ABSTRACT 31 + PRIOR_ASSESSMENT_ONLY 2,reproduced from frozen documentation/projections
+XML by period,145,2020+: 95/113 XML; pre-2020: 17/32 XML,reproduced from frozen documentation/projections

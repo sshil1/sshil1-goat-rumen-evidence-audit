@@ -1,0 +1,75 @@
+Scenario,Year,Count
+Core 145,2024,26
+Core 145,2025,25
+Core 145,2026,23
+Core 145,2023,13
+Core 145,2022,10
+Core 145,2021,8
+Core 145,2020,8
+Core 145,2019,8
+Core 145,2018,5
+Core 145,2015,4
+Core 145,2016,3
+Core 145,2017,3
+Core 145,2011,2
+Core 145,2014,2
+Core 145,2002,1
+Core 145,2009,1
+Core 145,2007,1
+Core 145,2012,1
+Core 145,2013,1
+Grade A 48,2025,9
+Grade A 48,2023,6
+Grade A 48,2024,6
+Grade A 48,2026,5
+Grade A 48,2022,4
+Grade A 48,2021,3
+Grade A 48,2015,3
+Grade A 48,2019,3
+Grade A 48,2020,3
+Grade A 48,2018,1
+Grade A 48,2017,1
+Grade A 48,2002,1
+Grade A 48,2011,1
+Grade A 48,2016,1
+Grade A 48,2014,1
+Baseline 260,2024,44
+Baseline 260,2025,40
+Baseline 260,2026,36
+Baseline 260,2023,23
+Baseline 260,2022,17
+Baseline 260,2021,16
+Baseline 260,2020,13
+Baseline 260,2019,13
+Baseline 260,2018,12
+Baseline 260,2017,10
+Baseline 260,2015,9
+Baseline 260,2016,6
+Baseline 260,2011,4
+Baseline 260,2013,4
+Baseline 260,2012,4
+Baseline 260,2014,3
+Baseline 260,2009,2
+Baseline 260,2002,2
+Baseline 260,1990,1
+Baseline 260,2007,1
+Expanded 282,2024,47
+Expanded 282,2025,45
+Expanded 282,2026,37
+Expanded 282,2023,24
+Expanded 282,2022,21
+Expanded 282,2021,18
+Expanded 282,2020,16
+Expanded 282,2019,14
+Expanded 282,2018,13
+Expanded 282,2017,11
+Expanded 282,2015,9
+Expanded 282,2016,6
+Expanded 282,2011,4
+Expanded 282,2013,4
+Expanded 282,2012,4
+Expanded 282,2014,3
+Expanded 282,2009,2
+Expanded 282,2002,2
+Expanded 282,1990,1
+Expanded 282,2007,1

@@ -1,0 +1,42 @@
+{
+ "gradeA_vs_core": {
+  "observed": 12,
+  "null_mean": 14.508,
+  "null_p2.5": 12.0,
+  "null_p97.5": 17.0,
+  "P_null_le_observed": 0.0648,
+  "reps": 5000
+ },
+ "drop1_null": {
+  "18": 16,
+  "19": 262,
+  "20": 722
+ },
+ "window_2011_2025": {
+  "n_core": 119,
+  "n_gradeA": 42,
+  "observed": 11,
+  "null_mean": 14.081,
+  "null_p2.5": 11.0,
+  "null_p97.5": 17.0,
+  "P_null_le_observed": 0.0272,
+  "reps": 5000
+ },
+ "prevalence": [
+  {
+   "term": "RUMEN MICROBIOME",
+   "gradeA": "32/48",
+   "rest": "84/97",
+   "odds_ratio": 0.31,
+   "fisher_p": 0.0075
+  },
+  {
+   "term": "RUMEN FERMENTATION",
+   "gradeA": "14/48",
+   "rest": "45/97",
+   "odds_ratio": 0.476,
+   "fisher_p": 0.0506
+  }
+ ],
+ "seed": 20261130
+}

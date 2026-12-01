@@ -1,0 +1,17 @@
+{
+  "upload_type": "dataset",
+  "title": "Goat rumen microbiome evidence map: frozen metadata projections, reviewer-facing supplementary tables and reproducible audit code (V10)",
+  "description": "<p>Rights-curated companion deposit for the manuscript on an AI-adjudicated evidence map of goat rumen microbiome research (2,727 records; 145 core). Contains frozen bibliographic metadata projections (no abstracts), excerpt-free supplementary tables (S26 source-locator index, S27 compact study matrix and related tables), Phase 10 analysis outputs (S30-S37, random-subset null model draws), Figures 7-8, and the Python audit code with unit and integration tests. Full-text XML, source excerpts (S17) and abstract-bearing tables are intentionally excluded for copyright reasons. Screening and adjudication were AI-assisted; see README for limitations.</p>",
+  "creators": [
+    {"name": "Shil, Sharadindu", "affiliation": "Genomics and Molecular Biology Laboratory, CLART, Paschimbanga Go Sampad Bikash Sanstha, Kalyani, India", "orcid": "0000-0002-6167-2244"},
+    {"name": "Koner, Gouri Shankar", "affiliation": "Genomics and Molecular Biology Laboratory, CLART, Paschimbanga Go Sampad Bikash Sanstha, Kalyani, India"},
+    {"name": "Mandal, Ajoy", "affiliation": "ICAR-National Dairy Research Institute, Eastern Regional Station, Kalyani, India", "orcid": "0000-0002-6455-4526"},
+    {"name": "Debnath, Anusuya", "affiliation": "Department of Biotechnology, Brainware University, Barasat, India", "orcid": "0000-0001-7660-8715"}
+  ],
+  "keywords": ["goat", "rumen microbiome", "evidence map", "bibliometrics", "reproducibility", "null model", "Capra hircus"],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "notes": "Code is MIT-licensed (LICENSE); data, tables and figures are CC BY 4.0 (LICENSE-DATA). No funding was received."
+}

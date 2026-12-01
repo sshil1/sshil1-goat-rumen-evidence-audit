@@ -1,0 +1,36 @@
+{
+  "decision_counts": {
+    "UNRESOLVED_NOT_ANALYZED": 1696,
+    "EXCLUDE_PRIMARY_SCOPE": 836,
+    "INCLUDE_CORE": 145,
+    "RETAIN_SECONDARY": 50
+  },
+  "grade_counts": {
+    "B_XML_RULE_PLUS_SCOPE_INSPECTION": 72,
+    "A_PRIOR_PUBLISHER_REVIEW": 29,
+    "C_ABSTRACT_EXPLICIT_RULE": 25,
+    "A_PRIOR_TARGETED_XML": 17,
+    "A_CURRENT_PUBLISHER_REVIEW": 2
+  },
+  "strict_source_n": 48,
+  "baseline_core_n": 118,
+  "sensitivity_core_n": 140,
+  "external_core_n": 2,
+  "core_original_group": {
+    "ORIGINAL_SELECTED_261": 118,
+    "UNRESOLVED_263": 18,
+    "ORIGINAL_EXCLUDED_2201": 7,
+    "EXTERNAL_DISCOVERY": 2
+  },
+  "random_sample_decisions": {
+    "UNRESOLVED_NOT_ANALYZED": 112,
+    "EXCLUDE_PRIMARY_SCOPE": 88
+  },
+  "baseline_sha256": "f3ae5ff27b8f28b2c2496707785fff5147022d76a05e7b4b26d17968b9243a80",
+  "candidate_sha256": "a79be8d303eba75c47a440f3084892bc8b0765fc9bc9d9fafa34da4ca6eeea19",
+  "xml_verified": 478,
+  "population_n": 2727,
+  "human_screening": "NOT_PERFORMED",
+  "reference_standard": "NOT_ESTABLISHED",
+  "scope": "Original direct goat-rumen microbial research; secondary resources separate; no unresolved counted as exclusion."
+}

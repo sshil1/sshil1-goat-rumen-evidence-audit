@@ -1,0 +1,5 @@
+assay_tier,n,with_phenotype_cue,with_metabolite_cue,caveat
+0 Assay not located,19,14,5,automated S27 cues; 121/145 not case-adjudicated; RNA_to_cDNA cue excluded (often host RT-qPCR)
+1 Composition only (amplicon/qPCR/culture),95,60,48,automated S27 cues; 121/145 not case-adjudicated; RNA_to_cDNA cue excluded (often host RT-qPCR)
+2 Genetic potential (shotgun cue),17,13,9,automated S27 cues; 121/145 not case-adjudicated; RNA_to_cDNA cue excluded (often host RT-qPCR)
+3 Activity (microbial RNA/protein/enzyme cue),14,10,6,automated S27 cues; 121/145 not case-adjudicated; RNA_to_cDNA cue excluded (often host RT-qPCR)

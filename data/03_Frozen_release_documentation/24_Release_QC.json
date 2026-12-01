@@ -1,0 +1,14 @@
+{
+  "ledger_unique": true,
+  "core_145x56": true,
+  "core_doi_duplicates_zero": true,
+  "prior_snapshots_sha256_match": true,
+  "baseline_retained_field_values_unchanged": true,
+  "decision_totals_reconcile": true,
+  "core_22_candidates_retained": true,
+  "external_two_retained": true,
+  "xml_identity_checks": 478,
+  "animal_identity_authenticated": 0,
+  "human_screening": "NOT_PERFORMED",
+  "reproduction_input_zip_sha256": "c347824e10200b5ae2d37615c84935df4401d956d5e9bb9755590a4917d9816e"
+}

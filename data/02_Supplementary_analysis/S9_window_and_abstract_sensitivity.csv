@@ -1,0 +1,11 @@
+Window,Scenario,N,2020_or_later,2026,DOI_n,Top20_overlap_window_core,Jaccard,DE_present
+All indexed years,Core 145,145,113,23,142,20,1.0,143
+All indexed years,Grade A 48,48,36,5,48,12,0.42857142857142855,46
+All indexed years,Baseline 260,260,189,36,250,17,0.7391304347826086,260
+All indexed years,Expanded 282,282,208,37,272,17,0.7391304347826086,282
+All indexed years,Core minus confirmed abstract,144,112,23,141,19,0.9047619047619048,142
+Common completed years,Core 145,119,90,0,118,20,1.0,117
+Common completed years,Grade A 48,42,31,0,42,11,0.3793103448275862,40
+Common completed years,Baseline 260,218,153,0,213,14,0.5384615384615384,218
+Common completed years,Expanded 282,239,171,0,234,16,0.6666666666666666,239
+Common completed years,Core minus confirmed abstract,118,89,0,117,19,0.9047619047619048,116
