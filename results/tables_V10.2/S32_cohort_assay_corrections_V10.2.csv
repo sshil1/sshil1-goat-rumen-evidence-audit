@@ -1,0 +1,10 @@
+study,V9_statement_or_assumption,verified_design_fact,consequence
+Lei 2025 (ref 27),160 goat rumen metagenomes from 8 breeds,"123 newly sampled + 37 public; 5,514 MAGs at 99% ANI",Cohort provenance; not all new samples
+Lei 2025 (ref 27),177 phenotyped goats support milk-fat association,10 HH vs 10 LL selected at +/-0.5 SD extremes of 177 Saanen; LEfSe treated samples as independent; serum NAM HH 9 vs LL 7,Extreme-phenotype selection; effect sizes inflated
+Lei 2025 (ref 27),P. bryantii supplementation causal for milk fat,"10 Guanzhong goats, n=5/group, groups housed in separate pens, 17 d",Pen fully confounded with treatment; pilot only
+Xu 2025 (ref 28),SARA susceptible vs tolerant cohort,47 tie-stalled goats; 15 vs 21 classified post hoc on day 35 pH; many omics n=5/group; RMT arms n=3,Phenotype not randomised; very small transfer arms
+Chen 2025 (ref 29),Independent support for epithelial resilience,Same 47-goat program as ref 28 (and ref 30),Cohort dependency: count as one evidence lineage
+Zhang 2026 biochanin (ref 31),Metaproteome across groups,Pools of 2 goats; control and BH only; parent design Xu 2023 (ref 32),Pool is unit of analysis; dose arm absent
+Candyrine 2018 (ref 33),11% and 20.4% CH4 reduction at two levels; deep metagenome,"Three doses: -7.8%, -20.4%, -21.0% CH4/kg DMI; 16S V3-V4 amplicon; methanogen decrease only a trend (P>0.05)",Numerical and assay-level error
+Andersen 2023 / Corral-Jara 2026 (refs 35-36),Two studies support ciliate/methanogenesis response,Same 4 cows + 4 goats Latin squares (32 samples),Not independent replication; goat n=4
+Du 2025 (ref 50),Ewe/lamb study,36 Inner Mongolia cashmere goats; title uses ewe/lamb,Species terminology; eligible
